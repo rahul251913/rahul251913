@@ -6,7 +6,13 @@ Exploring web and game development through hands-on projects.
 
 ## 👨‍💻 About me
 
-I'm exploring web and game development through practical projects, from an academic app prototype to a 3D runner.
+🌐 My projects include an enhanced academic app prototype.
+
+🎮 3D-Runner is my game development project.
+
+🧮 Calculator is a basic HTML calculator.
+
+🛠️ My repositories include HTML and ShaderLab projects.
 
 ## 🚀 Selected projects
 
@@ -25,3 +31,9 @@ I'm exploring web and game development through practical projects, from an acade
 ## 📊 GitHub at a glance
 
 ![GitHub followers](https://img.shields.io/github/followers/rahul251913?style=for-the-badge&logo=github&label=Followers&color=0075ca) ![GitHub stars](https://img.shields.io/github/stars/rahul251913?style=for-the-badge&logo=github&label=Stars&color=7c3aed)
+
+![GitHub contribution streak](https://streak-stats.demolab.com/?user=rahul251913&theme=github-dark-blue)
+
+## 📈 Contribution activity
+
+![Rahul's GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rahul251913&theme=github-dark)
