@@ -1,4 +1,4 @@
-![Rahul Palyal's GitHub profile banner](rahul-profile-banner.png)
+![Rahul Palyal's GitHub profile banner](rahul-banner-dusk.png)
 
 # Hi, I'm Rahul Palyal 👋
 
