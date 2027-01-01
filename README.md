@@ -1,4 +1,4 @@
-![Rahul Palyal's GitHub profile banner](rahul-banner-dusk.png)
+![Animated riverside coding workspace](rahul-riverside-footer.gif)
 
 <h1 align="center"><img src="https://readme-typing-svg.demolab.com?font=Poppins&amp;weight=700&amp;size=32&amp;duration=2500&amp;pause=4000&amp;color=79C0FF&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=55&amp;lines=Hi%2C+I%27m+Rahul+Palyal" alt="Hi, I'm Rahul Palyal" /></h1>
 
@@ -39,3 +39,4 @@
 
 
 </div>
+
